@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "626047099685",
+    "project_id": "rubjobs-df8bf",
+    "storage_bucket": "rubjobs-df8bf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:626047099685:android:f1d25e7fdd555985ddb0cc",
+        "android_client_info": {
+          "package_name": "com.thanastudio.rubjobs"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "626047099685-ns2mngdvilm44kq7j3t0od71cm8kib2i.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.thanastudio.rubjobs",
+            "certificate_hash": "1b2ad392585a79c893085d3efe80032995ebfef6"
+          }
+        },
+        {
+          "client_id": "626047099685-53edn381skdfoudiegd1d0s72gmubjcn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuw8Nw8-NeDLeHNl9GoSKq9tbSFxaXk0M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "626047099685-53edn381skdfoudiegd1d0s72gmubjcn.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "626047099685-6b1m2ulusp61t11pev69gqiorb54cri8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.thanastudio.rubjobs"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
